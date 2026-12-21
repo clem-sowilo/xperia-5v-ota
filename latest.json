@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1797862271,
+    "datetime": 1797864627,
     "type": "UNOFFICIAL",
-    "version": "24.0-20261221-1511",
+    "version": "24.0-20261221-1550",
     "files": [
       {
-        "filename": "lineage-user-20261221-1511.zip",
-        "sha256": "917d51716f3a0e862f14c023c70966ee8b924a251c3d9af63f10299f4226e128",
-        "size": 1957537295,
-        "url": "https://github.com/clem-sowilo/xperia-5v-ota/releases/download/rom-20261221-1511/lineage-user-20261221-1511.zip",
+        "filename": "lineage-user-20261221-1550.zip",
+        "sha256": "b5dc095aba3c1e6862ce8b7905db64467133e473e918cb68cc92c2fc8b0aa319",
+        "size": 1957546179,
+        "url": "https://github.com/clem-sowilo/xperia-5v-ota/releases/download/rom-20261221-1550/lineage-user-20261221-1550.zip",
         "os_sdk_level": 37
       }
     ]
